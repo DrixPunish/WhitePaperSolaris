@@ -4,7 +4,7 @@ site:
   structure:
     - type: space
       key: space-1
-      title: Whitepaper
+      title: "Français "
       path: docs
       default: true
       content:
@@ -12,7 +12,7 @@ site:
         language: fr
     - type: space
       key: space-2
-      title: Whitepaper En
+      title: "English "
       path: whitepaper-en
       content:
         directory: null
