@@ -15,6 +15,7 @@
 
 ## 5. Gameplay & Key Features
 
+* [5.0 Free Mode — Try before you buy](5.-gameplay-and-fonctionnalites-cles/5.0-mode-gratuit.md)
 * [5.1 Universe Structure](5.-gameplay-and-fonctionnalites-cles/5.1-structure-de-lunivers.md)
 * [5.2 Resource System](5.-gameplay-and-fonctionnalites-cles/5.2-systeme-de-ressources.md)
 * [5.3 Empire Management](5.-gameplay-and-fonctionnalites-cles/5.3-gestion-de-lempire.md)

@@ -15,6 +15,7 @@
 
 ## 5. Gameplay & Fonctionnalités Clés
 
+* [5.0 Mode Gratuit — Essayer avant d'acheter](5.-gameplay-and-fonctionnalites-cles/5.0-mode-gratuit.md)
 * [5.1 Structure de l'Univers](5.-gameplay-and-fonctionnalites-cles/5.1-structure-de-lunivers.md)
 * [5.2 Système de Ressources](5.-gameplay-and-fonctionnalites-cles/5.2-systeme-de-ressources.md)
 * [5.3 Gestion de l'Empire](5.-gameplay-and-fonctionnalites-cles/5.3-gestion-de-lempire.md)
