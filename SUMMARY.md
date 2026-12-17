@@ -36,6 +36,7 @@
 * [5.18 Inter-Galactic Portals](5.-gameplay-and-fonctionnalites-cles/5.18-portails-inter-galactiques.md)
 * [5.19 Imperial Council](5.-gameplay-and-fonctionnalites-cles/5.19-conseil-imperial.md)
 * [5.20 Rarities & Asteroids](5.-gameplay-and-fonctionnalites-cles/5.20-raretes-and-asteroides.md)
+* [5.21 Espionage & Counter-Espionage](5.-gameplay-and-fonctionnalites-cles/5.21-espionnage-and-contre-espionnage.md)
 
 ## 6. Tokenomics
 
