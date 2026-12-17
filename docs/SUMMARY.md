@@ -4,7 +4,7 @@
 * [2. Architecture Technique & Actifs](2.-architecture-technique-and-actifs.md)
 * [3. Obtention de SLR](3.-obtention-de-slr.md)
 
-## 4. Roadmap
+## <i class="fa-map">:map:</i> 4. Roadmap
 
 * [🗺️ Roadmap Solaris](4.-roadmap/roadmap-solaris.md)
 * [4.1 Phase 1 — Genesis](4.-roadmap/4.1-phase-1-genesis.md)
@@ -13,7 +13,7 @@
 * [4.4 Phase 4 — Expansion](4.-roadmap/4.4-phase-4-expansion.md)
 * [4.5 Phase 5 — Sovereignty](4.-roadmap/4.5-phase-5-sovereignty.md)
 
-## 5. Gameplay & Fonctionnalités Clés
+## <i class="fa-gamepad-modern">:gamepad-modern:</i> 5. Gameplay & Fonctionnalités Clés
 
 * [5.0 Mode Gratuit — Essayer avant d'acheter](5.-gameplay-and-fonctionnalites-cles/5.0-mode-gratuit.md)
 * [5.1 Structure de l'Univers](5.-gameplay-and-fonctionnalites-cles/5.1-structure-de-lunivers.md)
@@ -37,7 +37,7 @@
 * [5.19 Conseil Impérial](5.-gameplay-and-fonctionnalites-cles/5.19-conseil-imperial.md)
 * [5.20 Raretés & Astéroïdes](5.-gameplay-and-fonctionnalites-cles/5.20-raretes-and-asteroides.md)
 
-## 6. Tokenomics
+## <i class="fa-coin-vertical">:coin-vertical:</i> 6. Tokenomics
 
 * [6.1. Vue d'Ensemble](6.-tokenomics/6.1.-vue-densemble.md)
 * [6.2. Philosophie Économique](6.-tokenomics/6.2.-philosophie-economique.md)
