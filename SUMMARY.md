@@ -37,6 +37,7 @@
 * [5.19 Imperial Council](5.-gameplay-and-fonctionnalites-cles/5.19-conseil-imperial.md)
 * [5.20 Rarities & Asteroids](5.-gameplay-and-fonctionnalites-cles/5.20-raretes-and-asteroides.md)
 * [5.21 Espionage & Counter-Espionage](5.-gameplay-and-fonctionnalites-cles/5.21-espionnage-and-contre-espionnage.md)
+* [5.22 Galactic Events](5.-gameplay-and-fonctionnalites-cles/5.22-evenements-galactiques.md)
 
 ## 6. Tokenomics
 
